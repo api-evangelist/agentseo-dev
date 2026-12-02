@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-AgentSEO is an SEO API for AI agents, developers, and automation workflows. Its REST API and MCP server support SERP analysis, keyword research, rank tracking, content gap analysis, local search visibility, and AI search visibility workflows. Self-service signup and an x-api-key are required; new accounts receive 100 one-time live credits without a credit card.
+AgentSEO provides a token‑optimized SEO API designed for AI agents, developers, and automation workflows. Through its REST endpoints and MCP server, it delivers compact SERP evidence for rank tracking, keyword research, content gap analysis, local search visibility, and AI‑driven search visibility workflows. The platform offers self‑service signup with API‑key authentication, a free introductory credit allotment, and scalable paid plans for ongoing usage. It aims to empower intelligent agents to integrate SEO data directly into applications and services.
 
-**Areas:** SEO · Artificial Intelligence · Search · Developer Tools
+**Areas:** SEO · Artificial Intelligence · Search · Developer Tools · Automation
 
 ## AgentSEO on APIs.io
 
@@ -158,6 +158,35 @@ Linked-data contexts for the provider's vocabulary.
 
 - [Agentseo Dev Context](https://apis.io/jsonld/agentseo-dev/agentseo-dev-context/)
 
+#### Overlays (24)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [AgentSEO Ai Overview Api Phrasing Overlay](https://apis.io/overlays/agentseo-dev/agentseo-dev-ai-overview-api-phrasing-overlay/)
+- [AgentSEO Ai Visibility Api Phrasing Overlay](https://apis.io/overlays/agentseo-dev/agentseo-dev-ai-visibility-api-phrasing-overlay/)
+- [AgentSEO Analyze Api Phrasing Overlay](https://apis.io/overlays/agentseo-dev/agentseo-dev-analyze-api-phrasing-overlay/)
+- [AgentSEO Audit Api Phrasing Overlay](https://apis.io/overlays/agentseo-dev/agentseo-dev-audit-api-phrasing-overlay/)
+- [AgentSEO Backlinks Api Phrasing Overlay](https://apis.io/overlays/agentseo-dev/agentseo-dev-backlinks-api-phrasing-overlay/)
+- [AgentSEO Content Api Phrasing Overlay](https://apis.io/overlays/agentseo-dev/agentseo-dev-content-api-phrasing-overlay/)
+- [AgentSEO Content Decay Api Phrasing Overlay](https://apis.io/overlays/agentseo-dev/agentseo-dev-content-decay-api-phrasing-overlay/)
+- [AgentSEO Domain Api Phrasing Overlay](https://apis.io/overlays/agentseo-dev/agentseo-dev-domain-api-phrasing-overlay/)
+- [AgentSEO Extract Api Phrasing Overlay](https://apis.io/overlays/agentseo-dev/agentseo-dev-extract-api-phrasing-overlay/)
+- [AgentSEO Jobs Api Phrasing Overlay](https://apis.io/overlays/agentseo-dev/agentseo-dev-jobs-api-phrasing-overlay/)
+- [AgentSEO Keyword Cluster Api Phrasing Overlay](https://apis.io/overlays/agentseo-dev/agentseo-dev-keyword-cluster-api-phrasing-overlay/)
+- [AgentSEO Keyword Ideas Api Phrasing Overlay](https://apis.io/overlays/agentseo-dev/agentseo-dev-keyword-ideas-api-phrasing-overlay/)
+- [AgentSEO Keyword Metrics Api Phrasing Overlay](https://apis.io/overlays/agentseo-dev/agentseo-dev-keyword-metrics-api-phrasing-overlay/)
+- [AgentSEO Llm Mentions Api Phrasing Overlay](https://apis.io/overlays/agentseo-dev/agentseo-dev-llm-mentions-api-phrasing-overlay/)
+- [AgentSEO Local Visibility Api Phrasing Overlay](https://apis.io/overlays/agentseo-dev/agentseo-dev-local-visibility-api-phrasing-overlay/)
+- [AgentSEO Opportunities Api Phrasing Overlay](https://apis.io/overlays/agentseo-dev/agentseo-dev-opportunities-api-phrasing-overlay/)
+- [AgentSEO Page Api Phrasing Overlay](https://apis.io/overlays/agentseo-dev/agentseo-dev-page-api-phrasing-overlay/)
+- [AgentSEO Pages Api Phrasing Overlay](https://apis.io/overlays/agentseo-dev/agentseo-dev-pages-api-phrasing-overlay/)
+- [AgentSEO Rank Api Phrasing Overlay](https://apis.io/overlays/agentseo-dev/agentseo-dev-rank-api-phrasing-overlay/)
+- [AgentSEO Search Api Phrasing Overlay](https://apis.io/overlays/agentseo-dev/agentseo-dev-search-api-phrasing-overlay/)
+- [AgentSEO Serp Api Phrasing Overlay](https://apis.io/overlays/agentseo-dev/agentseo-dev-serp-api-phrasing-overlay/)
+- [AgentSEO Site Api Phrasing Overlay](https://apis.io/overlays/agentseo-dev/agentseo-dev-site-api-phrasing-overlay/)
+- [AgentSEO Social Api Phrasing Overlay](https://apis.io/overlays/agentseo-dev/agentseo-dev-social-api-phrasing-overlay/)
+- [AgentSEO Webhooks Api Phrasing Overlay](https://apis.io/overlays/agentseo-dev/agentseo-dev-webhooks-api-phrasing-overlay/)
+
 #### Governance rules (1)
 
 Spectral rulesets for the provider's contracts.
@@ -208,16 +237,16 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 64.3** — strong · rubric 0.28.1 · scored 2026-11-21
+**Kin Score 64.4** — strong · rubric 0.30.0 · scored 2026-12-02
 
 | Facet | Score |
 |---|---|
-| Discoverability | 73.3 |
-| Contract quality | 65.9 |
+| Discoverability | 85.0 |
+| Contract quality | 67.9 |
 | Contract governance | 35.6 |
 | Operational transparency | 69.0 |
 | Developer ergonomics | 61.3 |
-| Access clarity | 69.8 |
+| Access clarity | 62.1 |
 
 **Agent readiness 38.1** — agent-ready
 
@@ -232,7 +261,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | documented (partial credit) |
 | OpenAPI Examples | — |
 | Rate Limit Signal | documented (partial credit) |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | yes |
 | Consent Identity | signal |
@@ -248,6 +277,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Onboarding Descriptor | — |
 | Dns Aid Index | na |
 | Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 26.4** — Horizontal (data, software, accessibility, platform)
 
